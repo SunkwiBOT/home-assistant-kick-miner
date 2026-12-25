@@ -1,0 +1,46 @@
+pause:
+  fields:
+    device_id:
+      required: true
+      selector:
+        device:
+          multiple: true
+          filter:
+            integration: kick_miner
+            model: Kick account
+    duration:
+      selector:
+        duration:
+resume:
+  fields:
+    device_id:
+      required: true
+      selector:
+        device:
+          multiple: true
+          filter:
+            integration: kick_miner
+            model: Kick account
+refresh:
+  fields:
+    device_id:
+      required: true
+      selector:
+        device:
+          multiple: true
+          filter:
+            integration: kick_miner
+            model: Kick account
+claim_drops:
+  fields:
+    device_id:
+      required: true
+      selector:
+        device:
+          multiple: true
+          filter:
+            integration: kick_miner
+            model: Kick account
+    drop_id:
+      selector:
+        text:
